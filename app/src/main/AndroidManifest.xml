@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Aplicacionsalud"
+        tools:targetApi="33">
+
+        <!-- Support per-app language persistence on Android 12 and below -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+        <!-- 1. Splash Screen (Launcher) -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Aplicacionsalud.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Login -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 3. Menú Principal -->
+        <activity
+            android:name=".ui.menu.MainMenuActivity"
+            android:exported="false" />
+
+        <!-- 4. Pruebas de Salud -->
+        <activity
+            android:name=".ui.pruebas.PruebasSaludActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 5. Registrar Resultado -->
+        <activity
+            android:name=".ui.resultados.RegistrarResultadoActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 6. Reporte Histórico -->
+        <activity
+            android:name=".ui.reporte.ReporteActivity"
+            android:exported="false" />
+
+        <!-- 7. Gráfica de Evolución -->
+        <activity
+            android:name=".ui.grafico.GraficoActivity"
+            android:exported="false" />
+
+        <!-- 8. Gestión de Usuarios (Admin) -->
+        <activity
+            android:name=".ui.usuarios.UsuariosActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+
+</manifest>

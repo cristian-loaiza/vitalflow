@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_health">
+        <item
+            android:id="@+id/nav_pruebas"
+            android:icon="@drawable/ic_medical_test"
+            android:title="@string/menu_opt_pruebas" />
+        <item
+            android:id="@+id/nav_resultados"
+            android:icon="@drawable/ic_add_result"
+            android:title="@string/menu_opt_resultados" />
+        <item
+            android:id="@+id/nav_reporte"
+            android:icon="@drawable/ic_report"
+            android:title="@string/menu_opt_reporte" />
+        <item
+            android:id="@+id/nav_grafico"
+            android:icon="@drawable/ic_chart"
+            android:title="@string/menu_opt_grafico" />
+    </group>
+
+    <group android:id="@+id/group_admin">
+        <item
+            android:id="@+id/nav_usuarios"
+            android:icon="@drawable/ic_users"
+            android:title="@string/menu_opt_usuarios" />
+    </group>
+
+    <group android:id="@+id/group_account">
+        <item
+            android:id="@+id/nav_idioma"
+            android:icon="@drawable/ic_language"
+            android:title="@string/menu_opt_idioma" />
+        <item
+            android:id="@+id/nav_cerrar_sesion"
+            android:icon="@drawable/ic_logout"
+            android:title="@string/menu_opt_cerrar_sesion" />
+    </group>
+</menu>

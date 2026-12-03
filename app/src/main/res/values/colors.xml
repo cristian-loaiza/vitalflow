@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- VitalFlow Brand Palette (inspired by app logo) -->
+    <color name="vf_navy">#0D2137</color>
+    <color name="vf_navy_light">#163454</color>
+    <color name="vf_primary">#1565C0</color>
+    <color name="vf_primary_bright">#1B75F0</color>
+    <color name="vf_primary_soft">#E6F1FD</color>
+    <color name="vf_secondary">#1FA971</color>
+    <color name="vf_secondary_bright">#2EC486</color>
+    <color name="vf_secondary_soft">#E5F8F0</color>
+    <color name="vf_teal">#0EA5A4</color>
+    <color name="vf_teal_soft">#E3F6F6</color>
+    <color name="vf_purple">#6366F1</color>
+    <color name="vf_purple_soft">#EEF2FF</color>
+    <color name="vf_amber">#D97706</color>
+    <color name="vf_amber_soft">#FEF3C7</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="vf_background">#F3F8FC</color>
+    <color name="vf_surface">#FFFFFF</color>
+    <color name="vf_surface_variant">#EAF2F8</color>
+    <color name="vf_border">#DCE7F2</color>
+    <color name="vf_text_primary">#0F1F33</color>
+    <color name="vf_text_secondary">#52667D</color>
+    <color name="vf_text_hint">#889BB0</color>
+
+    <!-- Semantic Colors -->
+    <color name="vf_success">#16A34A</color>
+    <color name="vf_success_soft">#DCFCE7</color>
+    <color name="vf_warning">#D97706</color>
+    <color name="vf_warning_soft">#FEF3C7</color>
+    <color name="vf_error">#DC2626</color>
+    <color name="vf_error_soft">#FEE2E2</color>
+</resources>

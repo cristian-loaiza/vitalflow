@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VitalFlow</string>
+    <string name="app_tagline">Your health, in clear motion</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_credits_title">Developed by</string>
+    <string name="splash_credits_names">Cristian Loaiza • Keren Benavides • Nestor Rico</string>
+    <string name="splash_version_format">Version %1$s</string>
+    <string name="splash_loading">Preparing your health workspace…</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_title_info">Information</string>
+    <string name="dialog_title_success">Success</string>
+    <string name="dialog_title_warning">Notice</string>
+    <string name="dialog_title_error">Error</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Welcome to VitalFlow</string>
+    <string name="login_subtitle">Sign in to manage your health tests and track your progress</string>
+    <string name="login_hint_user">Login</string>
+    <string name="login_hint_password">Password</string>
+    <string name="login_btn_connect">CONNECT</string>
+    <string name="login_btn_exit">EXIT</string>
+    <string name="login_err_empty">Please enter your login and password to continue.</string>
+    <string name="login_err_invalid">Invalid login or password. Please check your credentials and try again.</string>
+    <string name="login_err_inactive">Your account is currently INACTIVE. Please contact an administrator to enable access.</string>
+    <string name="login_exit_title">Exit VitalFlow</string>
+    <string name="login_exit_msg">Are you sure you want to close the application?</string>
+    <string name="login_language_chip">Language: EN</string>
+
+    <!-- Main Menu -->
+    <string name="menu_subtitle">MAIN MENU</string>
+    <string name="menu_greeting">Hello, %1$s</string>
+    <string name="menu_section_modules">Health Modules</string>
+    <string name="menu_section_admin">Administration</string>
+
+    <string name="menu_opt_pruebas">Health Tests</string>
+    <string name="menu_opt_pruebas_desc">Create and manage your medical tests</string>
+
+    <string name="menu_opt_resultados">Record Result</string>
+    <string name="menu_opt_resultados_desc">Save a new test measurement with date</string>
+
+    <string name="menu_opt_reporte">History Report</string>
+    <string name="menu_opt_reporte_desc">View all test results sorted by date</string>
+
+    <string name="menu_opt_grafico">Progress Chart</string>
+    <string name="menu_opt_grafico_desc">Track whether your health metrics improve</string>
+
+    <string name="menu_opt_usuarios">User Management</string>
+    <string name="menu_opt_usuarios_desc">Create users, assign roles and status</string>
+
+    <string name="menu_opt_idioma">Change Language</string>
+    <string name="menu_opt_cerrar_sesion">Sign Out</string>
+    <string name="menu_logout_title">Sign Out</string>
+    <string name="menu_logout_msg">Do you want to sign out and return to the login screen?</string>
+
+    <!-- Language Selector -->
+    <string name="lang_dialog_title">Select Language</string>
+    <string name="lang_spanish">Español (Spanish)</string>
+    <string name="lang_english">English</string>
+
+    <!-- Health Tests -->
+    <string name="pruebas_title">Health Tests</string>
+    <string name="pruebas_subtitle">Define the health exams you want to monitor (e.g. Body Weight, Fasting Glucose)</string>
+    <string name="pruebas_hint_codigo">Test code</string>
+    <string name="pruebas_hint_nombre">Test name</string>
+    <string name="pruebas_btn_save">SAVE TEST</string>
+    <string name="pruebas_btn_update">UPDATE TEST</string>
+    <string name="pruebas_btn_clear">CLEAR</string>
+    <string name="pruebas_list_title">Registered tests (%1$d)</string>
+    <string name="pruebas_empty_title">No health tests yet</string>
+    <string name="pruebas_empty_desc">Use the form above to add your first health test, for example: WGT - Body Weight or GLU - Fasting Glucose.</string>
+    <string name="pruebas_err_empty">Please enter both the code and name of the health test.</string>
+    <string name="pruebas_err_duplicate">A health test with code "%1$s" already exists. Please use a different code.</string>
+    <string name="pruebas_msg_created">The health test "%1$s" was registered successfully.</string>
+    <string name="pruebas_msg_updated">The health test "%1$s" was updated successfully.</string>
+    <string name="pruebas_delete_title">Delete Test</string>
+    <string name="pruebas_delete_msg">Do you want to delete "%1$s" (%2$s)? All associated results will also be removed.</string>
+    <string name="pruebas_msg_deleted">The health test was deleted successfully.</string>
+    <string name="pruebas_code_badge">Code: %1$s</string>
+
+    <!-- Record Result -->
+    <string name="res_title">Record Result</string>
+    <string name="res_subtitle">Select the health test, enter the measurement value, and pick the exam date</string>
+    <string name="res_hint_prueba">Health test</string>
+    <string name="res_hint_valor">Result value</string>
+    <string name="res_hint_fecha">Exam date</string>
+    <string name="res_btn_save">SAVE</string>
+    <string name="res_btn_clear">CLEAR</string>
+    <string name="res_err_no_pruebas">You must create at least one health test first in the "Health Tests" module.</string>
+    <string name="res_err_select_prueba">Please select a health test from the dropdown list.</string>
+    <string name="res_err_empty_valor">Please enter the exam result value.</string>
+    <string name="res_err_invalid_valor">The entered value is not a valid number. Example: 72.5 or 98.</string>
+    <string name="res_err_empty_fecha">Please select the exam date using the calendar picker.</string>
+    <string name="res_msg_saved">The result for "%1$s" (%2$s) on %3$s was saved successfully.</string>
+    <string name="res_msg_cleared">The form fields have been cleared.</string>
+    <string name="res_date_picker_title">Select exam date</string>
+
+    <!-- Report -->
+    <string name="rep_title">History Report</string>
+    <string name="rep_subtitle">Sorted from newest date to oldest</string>
+    <string name="rep_filter_hint">Filter by test</string>
+    <string name="rep_filter_all">All tests</string>
+    <string name="rep_total_count">Showing %1$d record(s)</string>
+    <string name="rep_empty_title">No results recorded yet</string>
+    <string name="rep_empty_desc">Save measurements in "Record Result" to view your full history here sorted by date.</string>
+    <string name="rep_delete_title">Delete Result</string>
+    <string name="rep_delete_msg">Do you want to delete the result %1$s for "%2$s" on %3$s?</string>
+    <string name="rep_msg_deleted">The result was deleted successfully.</string>
+    <string name="rep_label_result">Result</string>
+
+    <!-- Chart -->
+    <string name="graf_title">Progress Chart</string>
+    <string name="graf_subtitle">Track how your health measurements evolve over time</string>
+    <string name="graf_select_hint">Select a health test</string>
+    <string name="graf_empty_pruebas">No health tests have been created yet. Create a test and record results to view its chart.</string>
+    <string name="graf_empty_results">The test "%1$s" has no recorded results yet. Add one or more measurements to see the chart.</string>
+    <string name="graf_stat_latest">Latest</string>
+    <string name="graf_stat_min">Minimum</string>
+    <string name="graf_stat_max">Maximum</string>
+    <string name="graf_stat_avg">Average</string>
+    <string name="graf_trend_title">Trend Summary</string>
+    <string name="graf_trend_single">Only 1 record (%1$s). Add more measurements across different dates to compare your progress.</string>
+    <string name="graf_trend_up">Increased by +%1$s compared to your first measurement (%2$s → %3$s).</string>
+    <string name="graf_trend_down">Decreased by %1$s compared to your first measurement (%2$s → %3$s).</string>
+    <string name="graf_trend_equal">Unchanged compared to your first measurement (%1$s).</string>
+    <string name="graf_chart_hint">Tap any point on the chart to inspect its exact value</string>
+    <string name="graf_point_selected">Date: %1$s  •  Value: %2$s</string>
+
+    <!-- Users (Admin) -->
+    <string name="usr_title">User Management</string>
+    <string name="usr_subtitle">Manage accounts with SHA-256 encrypted passwords</string>
+    <string name="usr_hint_login">Login (unique key)</string>
+    <string name="usr_hint_fullname">Full name (first and last name)</string>
+    <string name="usr_hint_password">Password</string>
+    <string name="usr_hint_password_edit">New password (leave blank to keep current)</string>
+    <string name="usr_hint_profile">Role</string>
+    <string name="usr_hint_state">Status</string>
+    <string name="usr_profile_normal">Usuario Normal</string>
+    <string name="usr_profile_admin">Administrador</string>
+    <string name="usr_state_active">Activo</string>
+    <string name="usr_state_inactive">Inactivo</string>
+    <string name="usr_btn_save">SAVE USER</string>
+    <string name="usr_btn_update">UPDATE USER</string>
+    <string name="usr_btn_clear">CLEAR</string>
+    <string name="usr_list_title">Users in system (%1$d)</string>
+    <string name="usr_err_empty">Please enter login, full name, and password.</string>
+    <string name="usr_err_empty_edit">Please enter the user\'s full name.</string>
+    <string name="usr_err_duplicate">Login "%1$s" already exists. Please choose another login.</string>
+    <string name="usr_err_self_deactivate">You cannot deactivate your own active administrator account.</string>
+    <string name="usr_msg_created">User "%1$s" was created with a SHA-256 encrypted password.</string>
+    <string name="usr_msg_updated">User "%1$s" was updated successfully.</string>
+    <string name="usr_toggle_title">Change Status</string>
+    <string name="usr_toggle_msg">Do you want to change "%1$s"\'s status to %2$s?</string>
+    <string name="usr_msg_toggled">User "%1$s" status is now %2$s.</string>
+    <string name="usr_no_permission">Only users with the Administrator role can access User Management.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_logo">VitalFlow logo</string>
+    <string name="cd_menu">Open navigation drawer</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+</resources>

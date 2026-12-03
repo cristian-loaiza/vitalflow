@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Aplicacionsalud" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/vf_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/vf_primary_soft</item>
+        <item name="colorOnPrimaryContainer">@color/vf_navy</item>
+
+        <item name="colorSecondary">@color/vf_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/vf_secondary_soft</item>
+        <item name="colorOnSecondaryContainer">@color/vf_navy</item>
+
+        <item name="colorError">@color/vf_error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <item name="android:colorBackground">@color/vf_background</item>
+        <item name="colorSurface">@color/vf_surface</item>
+        <item name="colorOnSurface">@color/vf_text_primary</item>
+        <item name="colorSurfaceVariant">@color/vf_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/vf_text_secondary</item>
+        <item name="colorOutline">@color/vf_border</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/vf_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Aplicacionsalud" parent="Base.Theme.Aplicacionsalud" />
+
+    <style name="Theme.Aplicacionsalud.Splash" parent="Theme.Aplicacionsalud">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:navigationBarColor">@color/vf_navy</item>
+    </style>
+
+    <!-- Reusable Component Styles -->
+    <style name="VitalFlow.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="cardBackgroundColor">@color/vf_surface</item>
+        <item name="strokeColor">@color/vf_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="VitalFlow.InputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/vf_primary</item>
+        <item name="boxBackgroundColor">@color/vf_surface</item>
+        <item name="hintTextColor">@color/vf_primary</item>
+    </style>
+
+    <style name="VitalFlow.DropdownLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/vf_primary</item>
+        <item name="boxBackgroundColor">@color/vf_surface</item>
+        <item name="hintTextColor">@color/vf_primary</item>
+    </style>
+
+    <style name="VitalFlow.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="backgroundTint">@color/vf_primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="VitalFlow.SecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="strokeColor">@color/vf_primary</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/vf_primary</item>
+    </style>
+
+    <style name="VitalFlow.DangerOutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="strokeColor">@color/vf_error</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/vf_error</item>
+    </style>
+</resources>

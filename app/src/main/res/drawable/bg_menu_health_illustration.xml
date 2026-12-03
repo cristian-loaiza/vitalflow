@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="780dp"
+    android:viewportWidth="360"
+    android:viewportHeight="780">
+
+    <!-- Soft wellness sky-to-mint base -->
+    <path android:pathData="M0,0 L360,0 L360,780 L0,780 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="360"
+                android:endY="780"
+                android:type="linear">
+                <item android:color="#EEF6FD" android:offset="0.0" />
+                <item android:color="#F4F9FC" android:offset="0.55" />
+                <item android:color="#E7F7F1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top hero curved backdrop -->
+    <path android:pathData="M0,0 L360,0 L360,210 Q270,258 180,236 Q90,214 0,248 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="360"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#0D2137" android:offset="0.0" />
+                <item android:color="#155BA3" android:offset="0.58" />
+                <item android:color="#1FA971" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft decorative wellness circles in hero -->
+    <path
+        android:fillColor="#18FFFFFF"
+        android:pathData="M315,45 m-65,0 a65,65 0 1,0 130,0 a65,65 0 1,0 -130,0" />
+    <path
+        android:fillColor="#12FFFFFF"
+        android:pathData="M45,180 m-55,0 a55,55 0 1,0 110,0 a55,55 0 1,0 -110,0" />
+
+    <!-- Subtle ECG heartbeat wave across hero -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M0,185 L88,185 L104,160 L122,205 L140,142 L158,195 L172,185 L360,185"
+        android:strokeWidth="2.5"
+        android:strokeColor="#28FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Soft decorative ambient circles in body -->
+    <path
+        android:fillColor="#0D1B75F0"
+        android:pathData="M330,430 m-90,0 a90,90 0 1,0 180,0 a90,90 0 1,0 -180,0" />
+    <path
+        android:fillColor="#0E2EC486"
+        android:pathData="M35,640 m-95,0 a95,95 0 1,0 190,0 a95,95 0 1,0 -190,0" />
+
+    <!-- Delicate medical cross watermark bottom right -->
+    <path
+        android:fillColor="#101565C0"
+        android:pathData="M292,665 h18 v-18 h16 v18 h18 v16 h-18 v18 h-16 v-18 h-18 z" />
+
+    <!-- Subtle ECG wave near bottom -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M0,730 L120,730 L136,712 L152,746 L168,696 L184,740 L198,730 L360,730"
+        android:strokeWidth="2"
+        android:strokeColor="#141FA971"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VitalFlow</string>
+    <string name="app_tagline">Tu salud, en claro movimiento</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_credits_title">Desarrollado por</string>
+    <string name="splash_credits_names">Cristian Loaiza • Keren Benavides • Nestor Rico</string>
+    <string name="splash_version_format">Versión %1$s</string>
+    <string name="splash_loading">Iniciando tu espacio de salud…</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_ok">Aceptar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_confirm">Confirmar</string>
+    <string name="dialog_title_info">Información</string>
+    <string name="dialog_title_success">¡Listo!</string>
+    <string name="dialog_title_warning">Atención</string>
+    <string name="dialog_title_error">Error</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Bienvenido a VitalFlow</string>
+    <string name="login_subtitle">Inicia sesión para gestionar tus pruebas y evolución de salud</string>
+    <string name="login_hint_user">Login</string>
+    <string name="login_hint_password">Contraseña</string>
+    <string name="login_btn_connect">CONECTAR</string>
+    <string name="login_btn_exit">SALIR</string>
+    <string name="login_err_empty">Por favor ingresa tu login y contraseña para continuar.</string>
+    <string name="login_err_invalid">El login o la contraseña son incorrectos. Verifica tus datos e intenta nuevamente.</string>
+    <string name="login_err_inactive">Tu usuario se encuentra en estado INACTIVO. Comunícate con un administrador para habilitar tu acceso.</string>
+    <string name="login_exit_title">Salir de VitalFlow</string>
+    <string name="login_exit_msg">¿Estás seguro de que deseas cerrar la aplicación?</string>
+    <string name="login_language_chip">Idioma: ES</string>
+
+    <!-- Main Menu -->
+    <string name="menu_subtitle">MENÚ PRINCIPAL</string>
+    <string name="menu_greeting">Hola, %1$s</string>
+    <string name="menu_section_modules">Módulos de Salud</string>
+    <string name="menu_section_admin">Administración</string>
+
+    <string name="menu_opt_pruebas">Pruebas de Salud</string>
+    <string name="menu_opt_pruebas_desc">Crea y administra tus exámenes médicos</string>
+
+    <string name="menu_opt_resultados">Registrar Resultado</string>
+    <string name="menu_opt_resultados_desc">Guarda un nuevo resultado con fecha</string>
+
+    <string name="menu_opt_reporte">Reporte Histórico</string>
+    <string name="menu_opt_reporte_desc">Consulta todas tus pruebas por fecha</string>
+
+    <string name="menu_opt_grafico">Gráfica de Evolución</string>
+    <string name="menu_opt_grafico_desc">Visualiza si tus datos mejoran en el tiempo</string>
+
+    <string name="menu_opt_usuarios">Gestión de Usuarios</string>
+    <string name="menu_opt_usuarios_desc">Crea usuarios, asigna perfiles y estados</string>
+
+    <string name="menu_opt_idioma">Cambiar Idioma</string>
+    <string name="menu_opt_cerrar_sesion">Cerrar Sesión</string>
+    <string name="menu_logout_title">Cerrar Sesión</string>
+    <string name="menu_logout_msg">¿Deseas cerrar tu sesión actual y volver a la pantalla de inicio de sesión?</string>
+
+    <!-- Language Selector -->
+    <string name="lang_dialog_title">Seleccionar Idioma</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_english">English (Inglés)</string>
+
+    <!-- Pruebas de Salud -->
+    <string name="pruebas_title">Pruebas de Salud</string>
+    <string name="pruebas_subtitle">Define los exámenes que deseas monitorear (ej. Peso Corporal, Glicemia en Ayunas)</string>
+    <string name="pruebas_hint_codigo">Código de la prueba</string>
+    <string name="pruebas_hint_nombre">Nombre de la prueba</string>
+    <string name="pruebas_btn_save">GUARDAR PRUEBA</string>
+    <string name="pruebas_btn_update">ACTUALIZAR PRUEBA</string>
+    <string name="pruebas_btn_clear">LIMPIAR</string>
+    <string name="pruebas_list_title">Pruebas registradas (%1$d)</string>
+    <string name="pruebas_empty_title">Aún no hay pruebas creadas</string>
+    <string name="pruebas_empty_desc">Usa el formulario superior para agregar tu primera prueba de salud, por ejemplo: PESO - Peso Corporal o GLI - Glicemia en Ayunas.</string>
+    <string name="pruebas_err_empty">Debes ingresar tanto el código como el nombre de la prueba de salud.</string>
+    <string name="pruebas_err_duplicate">Ya existe una prueba de salud con el código "%1$s". Usa otro código.</string>
+    <string name="pruebas_msg_created">La prueba de salud "%1$s" fue registrada correctamente.</string>
+    <string name="pruebas_msg_updated">La prueba de salud "%1$s" fue actualizada correctamente.</string>
+    <string name="pruebas_delete_title">Eliminar Prueba</string>
+    <string name="pruebas_delete_msg">¿Deseas eliminar la prueba "%1$s" (%2$s)? También se eliminarán sus resultados asociados.</string>
+    <string name="pruebas_msg_deleted">La prueba de salud fue eliminada correctamente.</string>
+    <string name="pruebas_code_badge">Código: %1$s</string>
+
+    <!-- Registrar Resultado -->
+    <string name="res_title">Registrar Resultado</string>
+    <string name="res_subtitle">Selecciona la prueba, ingresa el resultado obtenido y elige la fecha del examen</string>
+    <string name="res_hint_prueba">Prueba de salud</string>
+    <string name="res_hint_valor">Valor del resultado</string>
+    <string name="res_hint_fecha">Fecha de realización</string>
+    <string name="res_btn_save">GUARDAR</string>
+    <string name="res_btn_clear">LIMPIAR</string>
+    <string name="res_err_no_pruebas">Primero debes crear al menos una prueba de salud en el módulo "Pruebas de Salud".</string>
+    <string name="res_err_select_prueba">Por favor selecciona una prueba de salud de la lista desplegable.</string>
+    <string name="res_err_empty_valor">Por favor escribe el valor del resultado del examen.</string>
+    <string name="res_err_invalid_valor">El valor ingresado no es un número válido. Ejemplo: 72.5 o 98.</string>
+    <string name="res_err_empty_fecha">Por favor selecciona la fecha en que se realizó la prueba usando el calendario.</string>
+    <string name="res_msg_saved">El resultado de "%1$s" (%2$s) para la fecha %3$s se guardó exitosamente.</string>
+    <string name="res_msg_cleared">Los campos del formulario fueron limpiados.</string>
+    <string name="res_date_picker_title">Seleccionar fecha de la prueba</string>
+
+    <!-- Reporte -->
+    <string name="rep_title">Reporte Histórico</string>
+    <string name="rep_subtitle">Ordenado de la fecha más reciente a la más antigua</string>
+    <string name="rep_filter_hint">Filtrar por prueba</string>
+    <string name="rep_filter_all">Todas las pruebas</string>
+    <string name="rep_total_count">Mostrando %1$d registro(s)</string>
+    <string name="rep_empty_title">No hay resultados registrados</string>
+    <string name="rep_empty_desc">Registra resultados en la pantalla "Registrar Resultado" para consultarlos aquí ordenados por fecha.</string>
+    <string name="rep_delete_title">Eliminar Resultado</string>
+    <string name="rep_delete_msg">¿Deseas eliminar el resultado %1$s de "%2$s" del %3$s?</string>
+    <string name="rep_msg_deleted">El resultado fue eliminado correctamente.</string>
+    <string name="rep_label_result">Resultado</string>
+
+    <!-- Gráfica -->
+    <string name="graf_title">Gráfica de Evolución</string>
+    <string name="graf_subtitle">Analiza el comportamiento de tus pruebas a lo largo del tiempo</string>
+    <string name="graf_select_hint">Selecciona una prueba de salud</string>
+    <string name="graf_empty_pruebas">Aún no has creado pruebas de salud. Crea una prueba y registra resultados para ver su evolución.</string>
+    <string name="graf_empty_results">La prueba "%1$s" aún no tiene resultados registrados. Agrega uno o más resultados para visualizar la gráfica.</string>
+    <string name="graf_stat_latest">Último</string>
+    <string name="graf_stat_min">Mínimo</string>
+    <string name="graf_stat_max">Máximo</string>
+    <string name="graf_stat_avg">Promedio</string>
+    <string name="graf_trend_title">Análisis de tendencia</string>
+    <string name="graf_trend_single">Solo hay 1 registro (%1$s). Agrega más mediciones en distintas fechas para comparar tu evolución.</string>
+    <string name="graf_trend_up">Aumentó en +%1$s respecto a tu primera medición (%2$s → %3$s).</string>
+    <string name="graf_trend_down">Disminuyó en %1$s respecto a tu primera medición (%2$s → %3$s).</string>
+    <string name="graf_trend_equal">Se mantiene estable respecto a tu primera medición (%1$s).</string>
+    <string name="graf_chart_hint">Toca un punto de la gráfica para inspeccionar su valor exacto</string>
+    <string name="graf_point_selected">Fecha: %1$s  •  Valor: %2$s</string>
+
+    <!-- Usuarios (Admin) -->
+    <string name="usr_title">Gestión de Usuarios</string>
+    <string name="usr_subtitle">Administra las cuentas con contraseñas protegidas mediante SHA-256</string>
+    <string name="usr_hint_login">Login (clave única)</string>
+    <string name="usr_hint_fullname">Nombre completo (nombres y apellidos)</string>
+    <string name="usr_hint_password">Contraseña</string>
+    <string name="usr_hint_password_edit">Nueva contraseña (dejar vacío para conservar)</string>
+    <string name="usr_hint_profile">Perfil</string>
+    <string name="usr_hint_state">Estado</string>
+    <string name="usr_profile_normal">Usuario Normal</string>
+    <string name="usr_profile_admin">Administrador</string>
+    <string name="usr_state_active">Activo</string>
+    <string name="usr_state_inactive">Inactivo</string>
+    <string name="usr_btn_save">GUARDAR USUARIO</string>
+    <string name="usr_btn_update">ACTUALIZAR USUARIO</string>
+    <string name="usr_btn_clear">LIMPIAR</string>
+    <string name="usr_list_title">Usuarios en el sistema (%1$d)</string>
+    <string name="usr_err_empty">Por favor completa login, nombre completo y contraseña.</string>
+    <string name="usr_err_empty_edit">Por favor completa el nombre completo del usuario.</string>
+    <string name="usr_err_duplicate">El login "%1$s" ya existe. Elige un login diferente.</string>
+    <string name="usr_err_self_deactivate">No puedes inactivar tu propio usuario administrador mientras tienes sesión iniciada.</string>
+    <string name="usr_msg_created">El usuario "%1$s" fue creado con contraseña cifrada en SHA-256.</string>
+    <string name="usr_msg_updated">El usuario "%1$s" fue actualizado correctamente.</string>
+    <string name="usr_toggle_title">Cambiar Estado</string>
+    <string name="usr_toggle_msg">¿Deseas cambiar el estado de "%1$s" a %2$s?</string>
+    <string name="usr_msg_toggled">El estado del usuario "%1$s" ahora es %2$s.</string>
+    <string name="usr_no_permission">Solo los usuarios con perfil Administrador pueden acceder a la gestión de usuarios.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_logo">Logo de VitalFlow</string>
+    <string name="cd_menu">Abrir menú lateral</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_delete">Eliminar</string>
+</resources>

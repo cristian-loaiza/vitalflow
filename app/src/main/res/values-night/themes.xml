@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Maintain consistent clean high-contrast VitalFlow palette -->
+    <style name="Base.Theme.Aplicacionsalud" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/vf_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/vf_primary_soft</item>
+        <item name="colorOnPrimaryContainer">@color/vf_navy</item>
+
+        <item name="colorSecondary">@color/vf_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/vf_secondary_soft</item>
+        <item name="colorOnSecondaryContainer">@color/vf_navy</item>
+
+        <item name="colorError">@color/vf_error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <item name="android:colorBackground">@color/vf_background</item>
+        <item name="colorSurface">@color/vf_surface</item>
+        <item name="colorOnSurface">@color/vf_text_primary</item>
+        <item name="colorSurfaceVariant">@color/vf_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/vf_text_secondary</item>
+        <item name="colorOutline">@color/vf_border</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/vf_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
